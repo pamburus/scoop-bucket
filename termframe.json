@@ -3,14 +3,14 @@
   "homepage": "https://github.com/pamburus/termframe",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/pamburus/termframe/releases/download/v0.12.2/termframe-windows.zip",
-      "hash": "SHA256:b5f1385f5c61a157f7f0a41963543fb3616e1d6d5781b4ebe2dea7b72f9eaed3"
+      "url": "https://github.com/pamburus/termframe/releases/download/v0.13.0/termframe-windows.zip",
+      "hash": "SHA256:b180af32089fdda4c74c961cf6624a1c0fdaff8e78b671629b46617c54c20e35"
     },
     "arm64": {
-      "url": "https://github.com/pamburus/termframe/releases/download/v0.12.2/termframe-windows-arm64.zip",
-      "hash": "SHA256:07c51d69d7414ea0ccc8743ae9a383415f33b098d6c8f292f4c15cb21d205222"
+      "url": "https://github.com/pamburus/termframe/releases/download/v0.13.0/termframe-windows-arm64.zip",
+      "hash": "SHA256:d4b988d9addc6d1c93d58e5be8aed461334277448da956ed22d0822b7d17524d"
     }
   },
-  "version": "0.12.2",
+  "version": "0.13.0",
   "license": "MIT"
 }
